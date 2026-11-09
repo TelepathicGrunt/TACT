@@ -36,6 +36,7 @@ public class Config {
     public static final ForgeConfigSpec.DoubleValue ORTHOLANCE_MELEE_DAMAGE;
     public static final ForgeConfigSpec.DoubleValue EXTINCTION_SPEAR_MELEE_DAMAGE;
     public static final ForgeConfigSpec.DoubleValue EXTINCTION_SPEAR_THROWN_DAMAGE;
+    public static final ForgeConfigSpec.BooleanValue EXTINCTION_SPEAR_DISABLE_EXPLOSION;
     public static final ForgeConfigSpec.DoubleValue FROSTMINT_SPEAR_MELEE_DAMAGE;
     public static final ForgeConfigSpec.DoubleValue FROSTMINT_SPEAR_THROWN_DAMAGE;
     public static final ForgeConfigSpec.DoubleValue LIMESTONE_SPEAR_MELEE_DAMAGE;
@@ -448,6 +449,14 @@ public class Config {
                      Damage amount for ranged attack with Extinction Spear.
                     """)
                 .defineInRange("extinctionSpearRangedDamage", 10D, 0, 10000);
+
+        EXTINCTION_SPEAR_DISABLE_EXPLOSION = configBuilder
+                .comment("""
+                    ----------------------------------
+                    
+                     Disables the explosion from thrown Extinction Spear.
+                    """)
+                .define("extinctionSpearDisableExplosion", false);
 
         configBuilder.pop();
 
